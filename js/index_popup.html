@@ -1,0 +1,65 @@
+<!-- <style> 
+    .overlay {
+        background-color: black;
+        height: 100%;
+        width: 100%;
+        z-index: 1;
+        position: absolute;
+        opacity: 0.8;
+        top: 0px;
+        left: 0px;
+        display: none;
+    }
+
+    .popup {
+        border-radius: 10px;
+        position: absolute;
+        z-index: 3;
+        background-color: white;
+        color: black;
+        padding: 20px;
+        left: 30%;
+        width: 40%;
+        display: none;
+    }    
+</style>
+
+<button onclick="show()">Show</button>
+
+<div class="overlay"> </div>
+
+<div class="popup">
+    <p>
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Deserunt facilis accusantium repellat, asperiores expedita aliquid. Dolore, dolor maxime voluptatum, quisquam nemo eos natus nesciunt provident magnam minima, omnis sequi cum!
+    </p>
+    <button onclick="closepop()">Close</button>
+</div>
+
+<script>
+    var popupbox=document.querySelector(".popup")
+    var popupoverlay=document.querySelector(".overlay")
+
+    function show()
+    {
+        popupbox.style.display="block";
+        popupoverlay.style.display="block"
+    }
+
+    function closepop()
+    {
+        popupbox.style.display="none";
+        popupoverlay.style.display="none";
+    }
+</script> -->
+
+<button id="btn">Show</button>
+<script>
+    var btn=document.getElementById("btn")
+
+    btn.addEventListener("click",function() {
+        alert("Button clicked")
+    })
+    btn.addEventListener("mouseover",function() {
+        alert("Mouse Over")
+    })
+</script>

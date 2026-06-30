@@ -1,0 +1,15 @@
+<h1 id="h1">Name</h1>
+
+<button onclick="print_name(event)">B1</button>
+<button onclick="print_name(event)">B2</button>
+<button onclick="print_name(event)">B3</button>
+
+<script>
+    var h1=document.getElementById("h1");
+    
+    function print_name(event)
+    {
+        h1.textContent=event.target.textContent
+    }
+
+</script>
